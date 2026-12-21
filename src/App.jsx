@@ -35,7 +35,6 @@ function App() {
       <button onClick={handleClick} disabled={count >= countToWin}>
         {count}
       </button>
-      {count >= countToWin && "GG"}
 
       <button onClick={() => setCount(0)}>reset</button>
     </div>
